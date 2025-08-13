@@ -1,0 +1,12 @@
+* {
+ margin: 0px;
+ padding: 0px;
+ box-sizing: border-box;
+}
+body{
+ font-family: 'Be Vietnam', sans-serif;
+}
+a {
+ margin: 0px;
+ text-decoration: none;
+}
